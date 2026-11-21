@@ -38,6 +38,7 @@ for Windows, macOS and Linux; CI benchmarks fail the build on memory regressions
 ### More
 - [Lumen Grove](https://www.roblox.com/games/119675424382289) — a live idle-grow Roblox game; growth is a pure function of time, so a tampered save can't invent progress
 - [Gmail summarizer extension](https://github.com/cwilson-111/gmail-summarizer-extension) — Chrome MV3, summaries from a local Ollama model; nothing leaves the machine
+- [Email Summarizer backend](https://github.com/cwilson-111/Email-Summarizer) — Flask service behind a Gmail extension: OpenAI summaries, per-key daily request and token limits, Docker + Fly.io deploy
 - [omp-agents](https://github.com/cwilson-111/omp-agents) — specialist coding agents for the Oh My Pi harness, plus hooks for spoken reply briefings and usage budgets
 
 ## Stack
