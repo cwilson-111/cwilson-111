@@ -11,8 +11,8 @@ specialization in AI); MBA with an AI focus at USI ('28).
 
 ### [Jarvis](https://github.com/cwilson-111/jarvis) — local voice assistant
 Wake word → Silero VAD → Parakeet speech-to-text → streaming Ollama LLM →
-Kokoro speech, with barge-in, all on an 8 GB MacBook Air-class M2.
 Kokoro speech, with barge-in, all on an 8 GB M2 MacBook Pro.
+- **1.95 s** p50 from end of speech to first audio (3.48 s without sentence streaming)
 - **2.38 % WER** on 200 LibriSpeech utterances (faster-whisper small: 3.47 %)
 - Per-stage latency traces, wake-word miss/false-trigger rates, 3.6 GB peak RAM
 
