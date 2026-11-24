@@ -25,6 +25,14 @@ writes the results back to the CRM.
   run-to-run consistency and baselines — e.g. llama3.2 **AUC 0.73 [0.64, 0.82]**
   vs 0.59 for a length baseline on 100 synthetic calls
 
+### [context-ledger](https://github.com/cwilson-111/context-ledger) — why your coding agent cost what it did
+Charges every context item (tool output, file read, thinking) for each turn it
+rides along in the prompt, then flags cache busts, oversized outputs and retry
+loops and re-prices sessions under "what if" policies. Reads omp and Claude Code logs locally.
+- On 5,591 real requests: **84%** of spend was resending context; cache busts cost **13.6%**
+- Attribution reconciles with recorded billing to within 1.6% of prompt tokens
+- Token estimator fitted on held-out data: 10% median error vs 46% for chars/4
+
 ### [RAG Study Guide](https://github.com/cwilson-111/RAG-Studyguide) — retrieval over your course files
 Hybrid vector + BM25 search over PDF, Word, PowerPoint and Excel, answers that
 cite the exact page or slide, OCR fallback, "not in your material" instead of
