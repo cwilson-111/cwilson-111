@@ -28,8 +28,9 @@ writes the results back to the CRM.
 ### [context-ledger](https://github.com/cwilson-111/context-ledger) — why your coding agent cost what it did
 Charges every context item (tool output, file read, thinking) for each turn it
 rides along in the prompt, then flags cache busts, oversized outputs and retry
-loops and re-prices sessions under "what if" policies. Reads omp and Claude Code logs locally.
-- On 5,591 real requests: **84%** of spend was resending context; cache busts cost **13.6%**
+loops and re-prices sessions under "what if" policies. Reads omp and Claude Code logs locally;
+on PyPI as `uvx context-ledger`.
+- On 5,591 real requests: **84%** of spend was carrying context, not output; cache busts cost **13.6%**
 - Attribution reconciles with recorded billing to within 1.6% of prompt tokens
 - Token estimator fitted on held-out data: 10% median error vs 46% for chars/4
 
