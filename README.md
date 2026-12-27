@@ -9,6 +9,16 @@ specialization in AI); MBA with an AI focus at USI ('28).
 
 **Portfolio, with screenshots and results: [cwilson-111.github.io](https://cwilson-111.github.io)**
 
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://cwilson-111.github.io/#atlas"><img src="https://cwilson-111.github.io/img/card-atlas.webp" alt="Atlas AI answers a question and shows its source" /></a><br /><b>Atlas AI</b><br />Answers from company documents</td>
+    <td width="33%" align="center"><a href="https://cwilson-111.github.io/#sales"><img src="https://cwilson-111.github.io/img/card-sales.webp" alt="A made-up sales call with its score and summary" /></a><br /><b>Sales call analysis</b><br />From recording to next steps</td>
+    <td width="33%" align="center"><a href="https://cwilson-111.github.io/#sentinel"><img src="https://cwilson-111.github.io/img/card-sentinel.webp" alt="Sentinel AI explains why an account looks unusual" /></a><br /><b>Sentinel AI</b><br />Unusual accounts, explained</td>
+  </tr>
+</table>
+
+<img src="img/results.svg" width="100%" alt="Results: Atlas AI ranks the right passage first for 75% of questions, up from 43%. Sales call analysis has an AUC of 0.83, up from 0.72. Sentinel AI finds 43% of new kinds of attack, against 10% for fixed rules." />
+
 ## Featured
 
 ### [Atlas AI](https://cwilson-111.github.io/#atlas) — answers from company documents
@@ -67,9 +77,24 @@ for Windows, macOS and Linux; CI benchmarks fail the build on memory regressions
 
 ## Stack
 
-Python · TypeScript · Luau — local inference with ONNX Runtime, sherpa-onnx,
-faster-whisper and Ollama · OpenAI API · ChromaDB · Streamlit · pydantic ·
-pytest / ruff / mypy · GitHub Actions
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+Also: llama.cpp, faster-whisper, sherpa-onnx, ChromaDB, OpenAI API, Luau, ruff, mypy
 
 ## Contact
 
