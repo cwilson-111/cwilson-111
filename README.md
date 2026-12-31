@@ -11,13 +11,19 @@ specialization in AI); MBA with an AI focus at USI ('28).
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://cwilson-111.github.io/#atlas"><img src="https://cwilson-111.github.io/img/card-atlas.webp" alt="Atlas AI answers a question and shows its source" /></a><br /><b>Atlas AI</b><br />Answers from company documents</td>
-    <td width="33%" align="center"><a href="https://cwilson-111.github.io/#sales"><img src="https://cwilson-111.github.io/img/card-sales.webp" alt="A made-up sales call with its score and summary" /></a><br /><b>Sales call analysis</b><br />From recording to next steps</td>
-    <td width="33%" align="center"><a href="https://cwilson-111.github.io/#sentinel"><img src="https://cwilson-111.github.io/img/card-sentinel.webp" alt="Sentinel AI explains why an account looks unusual" /></a><br /><b>Sentinel AI</b><br />Unusual accounts, explained</td>
+    <td width="50%" align="center"><a href="https://cwilson-111.github.io/#atlas"><img src="https://cwilson-111.github.io/img/card-atlas.webp" alt="Atlas AI answers a question and shows its source" /></a><br /><b>Atlas AI</b><br />Answers from company documents</td>
+    <td width="50%" align="center"><a href="https://cwilson-111.github.io/#sales"><img src="https://cwilson-111.github.io/img/card-sales.webp" alt="A made-up sales call with its score and summary" /></a><br /><b>Sales call analysis</b><br />From recording to next steps</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://cwilson-111.github.io/#sentinel"><img src="https://cwilson-111.github.io/img/card-sentinel.webp" alt="Sentinel AI explains why an account looks unusual" /></a><br /><b>Sentinel AI</b><br />Unusual accounts, explained</td>
+    <td width="50%" align="center"><a href="https://cwilson-111.github.io/#vision"><img src="https://cwilson-111.github.io/img/card-vision.webp" alt="VisionIQ marks damaged pins on a circuit board in red" /></a><br /><b>VisionIQ</b><br />Defects marked on product photos</td>
   </tr>
 </table>
 
-<img src="img/results.svg" width="100%" alt="Results: Atlas AI ranks the right passage first for 75% of questions, up from 43%. Sales call analysis has an AUC of 0.83, up from 0.72. Sentinel AI finds 43% of new kinds of attack, against 10% for fixed rules." />
+<img src="img/results.svg" width="100%" alt="Results: Atlas AI ranks the right passage first for 75% of questions, up from 43%. Sales call analysis has an AUC of 0.83, up from 0.72. Sentinel AI finds 66% of new kinds of attack, against 3% for fixed rules. VisionIQ catches 83% of defects, against 43% for comparing whole photos." />
+
+I built these four together with Claude Code, an AI coding assistant.
+<sub>VisionIQ product photos: VisA, Zou et al., ECCV 2022, CC BY 4.0, with marks added.</sub>
 
 ## Featured
 
@@ -26,12 +32,21 @@ Hybrid search and reranking (BGE-M3, Qdrant) with a local LLM (Qwen3.5 9B on lla
 Every answer shows its source, and people only get answers from documents
 they're allowed to read. The code is private for now.
 - Right passage ranked first for **75%** of 40 held-out questions, against 43% for search by meaning only
-- 38 of 40 answers right, 16 of 16 uncovered questions declined, 1.4 s median per answer
+- 38 of 40 answers right, 16 of 16 uncovered questions declined, about 2 s per answer
+- Checks each sentence against the passage it cites: caught 60 of 60 altered on purpose, and
+  wrongly flagged 3 of 109 good ones
 
 ### [Sentinel AI](https://cwilson-111.github.io/#sentinel) — unusual accounts in Windows logs
 Learns what's normal for each account and explains what isn't. The code is private for now.
-- Found **43%** of attacks of kinds it had never seen, against 10% for fixed rules, at about
-  3 false alarms per company a week (100 simulated companies, 3.6 million events)
+- Found **66%** of attacks of kinds it had never seen, against 3% for fixed rules, at about
+  3 false alarms per company a week (100 simulated companies, 3.7 million events)
+
+### [VisionIQ](https://cwilson-111.github.io/#vision) — defects on product photos
+Learns from photos of good products only, then marks what looks different on new
+ones (DINOv2 patch features, nearest-neighbor search). The code is private for now.
+- Caught **83%** of 600 defects on six test products after 100 good photos of each,
+  wrongly flagging 6% of good ones; 73% on the hardest product
+- Learning a product takes under a minute, because nothing is trained
 
 ### [Jarvis](https://github.com/cwilson-111/jarvis) — local voice assistant
 Wake word → Silero VAD → Parakeet speech-to-text → streaming Ollama LLM →
@@ -43,7 +58,8 @@ Kokoro speech, with barge-in, all on an 8 GB M2 MacBook Pro.
 ### [AI Sales Call Analysis](https://github.com/cwilson-111/AI-Sales-Analysis) — LLM service + evaluation suite
 Transcribes recorded calls with faster-whisper on the GPU, labels who is
 speaking, and has a local or hosted LLM summarize and score them against a JSON
-schema. Built to read from and write to HubSpot (not yet run with a live account).
+schema. A trends page shows which objections come up most, by week and by rep.
+Built to read from and write to HubSpot (not yet run with a live account).
 - Ranks won calls above lost ones with **AUC 0.83 [0.75, 0.90]**, up from 0.72 with the
   first setup (100 synthetic calls, starting from audio)
 - A 13.7-minute call transcribed and analyzed in ~46 s (RTX 5070)

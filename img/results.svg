@@ -1,18 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-labelledby="t"><title id="t">Atlas AI: right passage first 43% to 75%. Sales call analysis: AUC 0.72 to 0.83. Sentinel AI: 43% of new kinds of attack found, fixed rules 10%.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="t"><title id="t">Atlas AI: right passage first 43% to 75%. Sales call analysis: AUC 0.72 to 0.83. Sentinel AI: 66% of new kinds of attack found, fixed rules 3%. VisionIQ: 83% of defects caught, comparing whole photos 43%.</title>
 <style>text{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;fill:#fff}.s{fill:#b7bfca;font-size:13px}.h{font-size:19px;font-weight:600;fill:#00F7FF}.m{font-size:14px}.v{font-size:22px;font-weight:600}.b{transform-box:fill-box;transform-origin:left;animation:g 1.2s ease-out}@keyframes g{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){.b{animation:none}}</style>
-<rect width="900" height="250" rx="12" fill="#0d1117"/>
+<rect width="900" height="480" rx="12" fill="#0d1117"/>
 <text class="h" x="30" y="46">Atlas AI</text><text class="m" x="30" y="70">Right passage ranked first</text>
-<text class="s" x="30" y="108">Search by meaning only</text><text class="v" x="280" y="108" text-anchor="end">43%</text><rect x="30" y="117" width="250" height="10" rx="4" fill="#1b2230"/><rect class="b" x="30" y="117" width="107.5" height="10" rx="4" fill="#6b7585"/>
-<text class="s" x="30" y="164">Now</text><text class="v" x="280" y="164" text-anchor="end">75%</text><rect x="30" y="173" width="250" height="10" rx="4" fill="#1b2230"/><rect class="b" x="30" y="173" width="187.5" height="10" rx="4" fill="#FF00FF"/>
+<text class="s" x="30" y="108">Search by meaning only</text><text class="v" x="410" y="108" text-anchor="end">43%</text><rect x="30" y="117" width="380" height="10" rx="4" fill="#1b2230"/><rect class="b" x="30" y="117" width="163.4" height="10" rx="4" fill="#6b7585"/>
+<text class="s" x="30" y="164">Now</text><text class="v" x="410" y="164" text-anchor="end">75%</text><rect x="30" y="173" width="380" height="10" rx="4" fill="#1b2230"/><rect class="b" x="30" y="173" width="285" height="10" rx="4" fill="#FF00FF"/>
 <text class="s" x="30" y="218">40 held-out questions</text>
-<path d="M305 30V220" stroke="#2b3240"/>
-<text class="h" x="320" y="46">Sales call analysis</text><text class="m" x="320" y="70">Won calls ranked above lost (AUC)</text>
-<text class="s" x="320" y="108">First setup</text><text class="v" x="570" y="108" text-anchor="end">0.72</text><rect x="320" y="117" width="250" height="10" rx="4" fill="#1b2230"/><rect class="b" x="320" y="117" width="180" height="10" rx="4" fill="#6b7585"/>
-<text class="s" x="320" y="164">Now</text><text class="v" x="570" y="164" text-anchor="end">0.83</text><rect x="320" y="173" width="250" height="10" rx="4" fill="#1b2230"/><rect class="b" x="320" y="173" width="207.5" height="10" rx="4" fill="#FF00FF"/>
-<text class="s" x="320" y="218">100 made-up calls; 0.5 is guessing</text>
-<path d="M595 30V220" stroke="#2b3240"/>
-<text class="h" x="610" y="46">Sentinel AI</text><text class="m" x="610" y="70">New kinds of attack found</text>
-<text class="s" x="610" y="108">Fixed rules</text><text class="v" x="860" y="108" text-anchor="end">10%</text><rect x="610" y="117" width="250" height="10" rx="4" fill="#1b2230"/><rect class="b" x="610" y="117" width="25" height="10" rx="4" fill="#6b7585"/>
-<text class="s" x="610" y="164">Sentinel</text><text class="v" x="860" y="164" text-anchor="end">43%</text><rect x="610" y="173" width="250" height="10" rx="4" fill="#1b2230"/><rect class="b" x="610" y="173" width="107.5" height="10" rx="4" fill="#FF00FF"/>
-<text class="s" x="610" y="218">100 simulated companies</text>
+<text class="h" x="490" y="46">Sales call analysis</text><text class="m" x="490" y="70">Won calls ranked above lost (AUC)</text>
+<text class="s" x="490" y="108">First setup</text><text class="v" x="870" y="108" text-anchor="end">0.72</text><rect x="490" y="117" width="380" height="10" rx="4" fill="#1b2230"/><rect class="b" x="490" y="117" width="273.6" height="10" rx="4" fill="#6b7585"/>
+<text class="s" x="490" y="164">Now</text><text class="v" x="870" y="164" text-anchor="end">0.83</text><rect x="490" y="173" width="380" height="10" rx="4" fill="#1b2230"/><rect class="b" x="490" y="173" width="315.4" height="10" rx="4" fill="#FF00FF"/>
+<text class="s" x="490" y="218">100 made-up calls; 0.5 is guessing</text>
+<text class="h" x="30" y="281">Sentinel AI</text><text class="m" x="30" y="305">New kinds of attack found</text>
+<text class="s" x="30" y="343">Fixed rules</text><text class="v" x="410" y="343" text-anchor="end">3%</text><rect x="30" y="352" width="380" height="10" rx="4" fill="#1b2230"/><rect class="b" x="30" y="352" width="11.4" height="10" rx="4" fill="#6b7585"/>
+<text class="s" x="30" y="399">Sentinel</text><text class="v" x="410" y="399" text-anchor="end">66%</text><rect x="30" y="408" width="380" height="10" rx="4" fill="#1b2230"/><rect class="b" x="30" y="408" width="250.8" height="10" rx="4" fill="#FF00FF"/>
+<text class="s" x="30" y="453">100 simulated companies</text>
+<text class="h" x="490" y="281">VisionIQ</text><text class="m" x="490" y="305">Defects caught on photos</text>
+<text class="s" x="490" y="343">Comparing whole photos</text><text class="v" x="870" y="343" text-anchor="end">43%</text><rect x="490" y="352" width="380" height="10" rx="4" fill="#1b2230"/><rect class="b" x="490" y="352" width="163.4" height="10" rx="4" fill="#6b7585"/>
+<text class="s" x="490" y="399">VisionIQ</text><text class="v" x="870" y="399" text-anchor="end">83%</text><rect x="490" y="408" width="380" height="10" rx="4" fill="#1b2230"/><rect class="b" x="490" y="408" width="315.4" height="10" rx="4" fill="#FF00FF"/>
+<text class="s" x="490" y="453">600 defects, six test products</text>
+<path d="M450 30V450M30 240H870" stroke="#2b3240"/>
 </svg>
